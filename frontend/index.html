@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashh AI — Describe your idea, we build the workflow</title>
+  <meta name="description" content="Flashh AI turns a simple text conversation into working workflows. Describe your idea in plain words — Flashh designs, builds, and runs it for you." />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5cff'/%3E%3Cstop offset='1' stop-color='%2300d4ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23070b14'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='16' fill='url(%23g)' text-anchor='middle' font-weight='bold'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="nav" id="nav">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Flashh AI home">
+        <span class="brand-mark" aria-hidden="true">&#9889;</span>
+        <span class="brand-name">Flashh</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#benefits">Why Flashh</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="#cta">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="#get">Start building</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="eyebrow reveal"><span class="pulse-dot"></span> Now in public beta &#8212; try it free</div>
+        <h1 class="hero-title reveal">
+          Describe your idea.<br/>
+          <span class="gradient-text">Flashh builds the workflow.</span>
+        </h1>
+        <p class="hero-sub reveal">
+          No code. No drag-and-drop mazes. Just a simple text conversation &#8212; Flashh listens, designs, and builds the workflow that gets it done. Built for makers, marketers, and everyone in between.
+        </p>
+        <div class="hero-cta reveal">
+          <form class="hero-email" id="hero-email" aria-label="Start building">
+            <label class="sr-only" for="hero-input">Work email</label>
+            <input id="hero-input" type="email" placeholder="you@company.com" required />
+            <button class="btn btn-primary" type="submit">Start building &#8594;</button>
+          </form>
+        </div>
+        <p class="hero-note reveal">Free for 14 days &#183; No credit card &#183; Cancel anytime</p>
+
+        <div class="hero-companions reveal" id="flashh-console" aria-label="Flashh building a workflow live">
+          <div class="console">
+            <div class="console-head">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="console-title">Flashh &#183; new workflow</span>
+            </div>
+            <div class="console-body">
+              <p class="msg user">I need an email that follows up with every new customer automatically.</p>
+              <p class="msg ai" data-cursor="true">Got it. I'll watch your Stripe events, draft the right message, and send a follow-up 48h after signup &#8212; with a fallback if they don't reply.</p>
+              <div class="flow" id="flow">
+                <div class="node done">Trigger <span>New customer</span></div>
+                <div class="node">Step <span>Draft email</span></div>
+                <div class="node">Step <span>Send after 48h</span></div>
+                <div class="node done">Run <span>Live &#10003;</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="proof" id="proof" aria-label="Trusted by teams">
+      <div class="container">
+        <p class="proof-label reveal">Trusted by builders at forward-thinking companies</p>
+        <div class="logos reveal">
+          <span class="logo">NOVA</span><span class="logo">vertex</span><span class="logo">Lumina</span><span class="logo">quoracode</span><span class="logo">HALCYON</span><span class="logo">birch&amp;co</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">From a sentence to a <span class="gradient-text">working system</span></h2>
+          <p class="reveal">Flashh reads intent, not jargon. Tell it what you want once &#8212; it handles the how.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal-stagger">
+            <span class="feature-icon">&#128172;</span>
+            <h3>Plain-text intelligence</h3>
+            <p>Skip the dashboard maze. Flashh parses your goals from everyday language and maps them to the right tools and steps.</p>
+          </article>
+          <article class="feature-card reveal-stagger">
+            <span class="feature-icon">&#129513;</span>
+            <h3>Auto-designed workflows</h3>
+            <p>Triggers, conditions, and actions are assembled for you &#8212; reviewed at a glance, tuned with a nudge.</p>
+          </article>
+          <article class="feature-card reveal-stagger">
+            <span class="feature-icon">&#128268;</span>
+            <h3>100+ integrations</h3>
+            <p>Stripe, Slack, Notion, Sheets, Gmail, and more. Flashh connects the tools you already rely on.</p>
+          </article>
+          <article class="feature-card reveal-stagger">
+            <span class="feature-icon">&#129309;</span>
+            <h3>Human-in-the-loop</h3>
+            <p>You approve sensitive steps. Flashh suggests, you decide. Confidence without the babysitting.</p>
+          </article>
+          <article class="feature-card reveal-stagger">
+            <span class="feature-icon">&#128737;&#65039;</span>
+            <h3>Enterprise-grade security</h3>
+            <p>End-to-end encryption, granular permissions, and SOC 2 alignment from day one.</p>
+          </article>
+          <article class="feature-card reveal-stagger">
+            <span class="feature-icon">&#9889;</span>
+            <h3>Iterate in seconds</h3>
+            <p>Spot a glitch? Tell Flashh in a sentence and watch it retool the workflow instantly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT SHOWCASE -->
+    <section class="product" id="product">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">One conversation. <span class="gradient-text">Every workflow.</span></h2>
+          <p class="reveal">From idea to automation in the time it takes to type a message.</p>
+        </div>
+        <div class="product-showcase reveal">
+          <div class="showcase-window">
+            <div class="showcase-head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>Flashh Builder</span></div>
+            <div class="showcase-body">
+              <div class="canvas" id="canvas" aria-hidden="true">
+                <span class="chip">Trigger</span>
+                <span class="chip">Slack message</span>
+                <span class="chip">&#8594;</span>
+                <span class="chip">Route</span>
+                <span class="chip">John replies</span>
+                <span class="chip">&#8594;</span>
+                <span class="chip">Action</span>
+                <span class="chip">Update sheet</span>
+              </div>
+            </div>
+          </div>
+          <div class="showcase-copy">
+            <h3 class="reveal">Built for the way <em>you</em> think</h3>
+            <ul class="ticks reveal">
+              <li>Natural language commands for every step</li>
+              <li>Visual canvas to fine-tune anything</li>
+              <li>Suggested next steps as you type</li>
+              <li>Runs in minutes across all your tools</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits" id="benefits">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Why teams <span class="gradient-text">switch to Flashh</span></h2>
+          <p class="reveal">Automation shouldn't be a job title. Make it a text message.</p>
+        </div>
+        <div class="benefit-grid">
+          <div class="benefit reveal-stagger">
+            <span class="benefit-num">01</span>
+            <h3>Speed to value</h3>
+            <p>Your first workflow is running before your coffee cools. Stop planning automation &#8212; start shipping it.</p>
+          </div>
+          <div class="benefit reveal-stagger">
+            <span class="benefit-num">02</span>
+            <h3>Zero learning curve</h3>
+            <p>No roadmap, no tutorials. If you can describe the outcome, Flashh builds the path.</p>
+          </div>
+          <div class="benefit reveal-stagger">
+            <span class="benefit-num">03</span>
+            <h3>Every teammate, included</h3>
+            <p>Non-technical teams automate confidently. Technical teams escape busywork. Everyone wins.</p>
+          </div>
+          <div class="benefit reveal-stagger">
+            <span class="benefit-num">04</span>
+            <h3>Grows with you</h3>
+            <p>One-off task today, enterprise pipeline tomorrow. Flashh scales workflows as your ambition does.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Loved by makers <span class="gradient-text">and operations alike</span></h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial reveal-stagger">
+            <blockquote>&#8220;I told Flashh my idea in two sentences. It built a customer feedback pipeline that's saved our team ~15 hours a week.&#8221;</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">MT</span><div><strong>Maya Torres</strong><span>Operations Lead</span></div></figcaption>
+          </figure>
+          <figure class="testimonial reveal-stagger">
+            <blockquote>&#8220;I'm not technical. Flashh did not care. I described my task and it ran. That honestly shouldn't be this easy.&#8221;</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">DJ</span><div><strong>Diego Juarez</strong><span>Founder, Lumena</span></div></figcaption>
+          </figure>
+          <figure class="testimonial reveal-stagger">
+            <blockquote>&#8220;We scaled our outreach without adding headcount. Flashh is the silent co-worker we didn't know we needed.&#8221;</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">AP</span><div><strong>Aisha Park</strong><span>VP Growth</span></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Simple pricing. <span class="gradient-text">Serious ROI.</span></h2>
+          <p class="reveal">Start free. Upgrade when Flashh is making you money or saving you hours.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal-stagger">
+            <h3>Starter</h3>
+            <p class="price">$0<span>/mo</span></p>
+            <ul class="price-features"><li>5 workflows</li><li>Core integrations</li><li>Community support</li><li>2 teammates</li></ul>
+            <a class="btn btn-ghost btn-block" href="#get">Start free</a>
+          </article>
+          <article class="price-card featured reveal-stagger">
+            <span class="badge">Most popular</span>
+            <h3>Pro</h3>
+            <p class="price">$29<span>/mo</span></p>
+            <ul class="price-features"><li>Unlimited workflows</li><li>All integrations + webhooks</li><li>Priority support</li><li>Advanced conditions &amp; branching</li><li>10 teammates</li></ul>
+            <a class="btn btn-primary btn-block" href="#get">Start 14-day trial</a>
+          </article>
+          <article class="price-card reveal-stagger">
+            <h3>Enterprise</h3>
+            <p class="price">Custom</p>
+            <ul class="price-features"><li>SSO &amp; audit logs</li><li>Dedicated support</li><li>Custom integrations</li><li>Unlimited seats</li></ul>
+            <a class="btn btn-ghost btn-block" href="#get">Talk to us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-head"><h2 class="reveal">Questions, <span class="gradient-text">answered</span></h2></div>
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>Do I need to know how to code?</summary>
+            <p>No. Flashh was built for everyone. Describe the outcome in plain language and it designs the workflow. Staying on the canvas is optional, never required.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Which tools integrate with Flashh?</summary>
+            <p>100+ integrations today, including Slack, Notion, Gmail, Google Sheets, Stripe, and webhooks. If it has an API, Flashh can talk to it.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Will it understand my messy, human instructions?</summary>
+            <p>That's the whole point. Flashh clarifies when it's unsure, asks one smart question, and keeps you informed &#8212; so you never babysit a half-built workflow.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>How secure is my data?</summary>
+            <p>Encryption at rest and in transit, granular permissions, and SOC 2-aligned practices. Your workflows are yours &#8212; we never train on your private data.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Can I cancel anytime?</summary>
+            <p>Any time, in two clicks, no calls. Paid plans have a 14-day free trial, and no card is required to start.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="get">
+      <div class="container cta-inner">
+        <h2 class="cta-title reveal">Your next great workflow is one message away.</h2>
+        <p class="cta-sub reveal">Join thousands turning ideas into living automation. Start free &#8212; no card, no code, no excuses.</p>
+        <form class="cta-form" id="cta-form" aria-label="Join Flashh">
+          <label class="sr-only" for="cta-input">Work email</label>
+          <input id="cta-input" type="email" placeholder="you@company.com" required />
+          <button class="btn btn-primary" type="submit">Get started free &#8594;</button>
+        </form>
+        <p class="cta-note">Free forever plan &#183; Cancel anytime &#183; Loved by teams at all scales</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">&#9889;</span><span class="brand-name">Flashh</span></a>
+        <p>Describe your idea. Build the workflow. Ship the outcome.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul><li><a href="#features">Features</a></li><li><a href="#product">Product tour</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul><li><a href="#top">About</a></li><li><a href="#top">Blog</a></li><li><a href="#top">Careers</a></li><li><a href="#top">Contact</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul><li><a href="#top">Privacy</a></li><li><a href="#top">Terms</a></li><li><a href="#top">Security</a></li></ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; <span id="year"></span> Flashh, Inc. All rights reserved. Crafted with &#9889;.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
